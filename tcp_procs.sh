@@ -147,8 +147,6 @@ done
 
 # ================ Help ==================
 
-# Get the directory where THIS script is located (handles symlinks)
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SCRIPT_NAME="${BASH_SOURCE[0]}"
 
+SCRIPT_NAME="${BASH_SOURCE[0]}"
 echo "[Info] To see more details use: $SCRIPT_NAME <PID>"
